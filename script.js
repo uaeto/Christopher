@@ -143,10 +143,10 @@ const galleries = {
   bayfront: {
     title: "Bayfront 🌊",
     photos: [
-      "images/bayfront1.jpg",
-      "images/bayfront2.jpg",
-      "images/bayfront3.jpg",
-      "images/bayfront4.jpg"
+      "images/bayfront1.JPG",
+      "images/bayfront2.JPG",
+      "images/bayfront3.JPG",
+      "images/bayfront4.JPG"
     ]
   },
 
@@ -155,7 +155,7 @@ const galleries = {
     photos: [
       "images/swimming1.jpg",
       "images/swimming2.jpg",
-      "images/swimming3.jpg",
+      "images/swimming3.JPG",
       "images/swimming4.jpg"
     ]
   },
@@ -163,10 +163,10 @@ const galleries = {
   cuddling: {
     title: "Cuddling 🧸",
     photos: [
-      "images/cuddling1.jpg",
-      "images/cuddling2.jpg",
-      "images/cuddling3.jpg",
-      "images/cuddling4.jpg"
+      "images/cuddling1.JPG",
+      "images/cuddling2.JPG",
+      "images/cuddling3.JPG",
+      "images/cuddling4.JPG"
     ]
   },
 
@@ -174,9 +174,9 @@ const galleries = {
     title: "Anywhere Together ♡",
     photos: [
       "images/together1.jpg",
-      "images/together2.jpg",
+      "images/together2.JPG",
       "images/together3.jpg",
-      "images/together4.jpg"
+      "images/together4.JPG"
     ]
   }
 
@@ -236,12 +236,12 @@ const restaurants = {
 
   burgerpriest: {
     title: "The Burger's Priest 🍔",
-    photos: ["images/burgerpriest1.jpg"]
+    photos: ["images/burgerpriest1.JPG"]
   },
 
   tezgah: {
     title: "Tezgah 🥙",
-    photos: ["images/tezgah1.jpg"]
+    photos: ["images/tezgah1.JPG"]
   },
 
   hambrgr: {
@@ -252,12 +252,12 @@ const restaurants = {
   papajohns: {
     title: "Papa John's 🍕",
     message: "Didn't have any photos of us at Papa John's,<br> I think this is better though ;)",
-    photos: ["images/papajohns1.jpg"]
+    photos: ["images/papajohns1.JPG"]
   },
 
   villacaledon: {
     title: "Villa Caledon Inn 🍽️",
-    photos: ["images/villacaledon1.jpg"]
+    photos: ["images/villacaledon1.JPG"]
   },
 
   shawarma: {
