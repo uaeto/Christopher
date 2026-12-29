@@ -144,7 +144,7 @@ const galleries = {
     title: "Bayfront 🌊",
     photos: [
       "images/bayfront1.JPG",
-      "images/bayfront2.JPG",
+      "images/bayfront2.jpg",
       "images/bayfront3.JPG",
       "images/bayfront4.JPG"
     ]
@@ -246,7 +246,7 @@ const restaurants = {
 
   hambrgr: {
     title: "HAMBRGR 🍟",
-    photos: ["images/hambrgr1.jpg"]
+    photos: ["images/hambrgr1.JPG"]
   },
 
   papajohns: {
