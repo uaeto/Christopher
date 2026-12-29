@@ -143,7 +143,7 @@ const galleries = {
   bayfront: {
     title: "Bayfront 🌊",
     photos: [
-      "images/bayfront1.JPG",
+      "images/bayfront2.JPG",
       "images/bayfront2.JPG",
       "images/bayfront3.JPG",
       "images/bayfront4.JPG"
