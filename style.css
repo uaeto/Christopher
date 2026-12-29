@@ -382,7 +382,6 @@ h1 span, h2 span {
 /* =================================
    PAGE 3 - FAVOURITE PLACES
    ================================= */
-
 .fav-places-page {
   justify-content: center !important;
   align-items: center;
@@ -391,7 +390,6 @@ h1 span, h2 span {
 }
 
 /* Center the title */
-
 .fav-places-page .fav-header {
   width: 100%;
   max-width: 750px;
@@ -402,14 +400,13 @@ h1 span, h2 span {
 .fav-places-page .fav-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 30px;
+  gap: 20px;
   width: 100%;
   max-width: 650px;
   margin: 0 auto;
 }
 
 /* Preserve original card styling */
-
 .fav-places-page .fav-card {
   background: rgba(255,255,255,0.85);
   border: 1px solid #f5d5df;
@@ -422,7 +419,7 @@ h1 span, h2 span {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 9px;
+  gap: 19px;
   transition: 0.3s ease;
   color: var(--text);
   font-family: "DM Sans", sans-serif;
@@ -435,7 +432,6 @@ h1 span, h2 span {
 }
 
 /* Mobile */
-
 @media (max-width: 700px) {
   .fav-places-page {
     justify-content: center !important;
