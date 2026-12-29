@@ -1154,3 +1154,274 @@ h2 {
     padding: 35px 20px 90px !important;
   }
 }
+
+
+/* =====================================
+   MOBILE RESPONSIVE FIXES
+   ===================================== */
+
+@media (max-width: 700px) {
+
+  /* GENERAL PAGE LAYOUT */
+  .presentation {
+    width: 100%;
+    height: auto;
+    min-height: 100svh;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .page,
+  .page.active {
+    width: 100%;
+    height: auto;
+    min-height: 100svh;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  .page.active {
+    padding: 30px 16px 100px !important;
+    justify-content: flex-start !important;
+    gap: 20px;
+  }
+
+  /* HEADINGS */
+  h1 {
+    font-size: clamp(2rem, 9vw, 3.2rem);
+  }
+
+  h2 {
+    font-size: clamp(1.6rem, 7vw, 2.4rem);
+  }
+
+  /* INTRO PAGE */
+  .intro-content {
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 12px;
+    padding: 20px 5px;
+  }
+
+  .intro-content h1 {
+    flex: 0 0 100%;
+    max-width: 100%;
+    font-size: clamp(2rem, 8vw, 3rem);
+    text-align: center;
+    overflow-wrap: break-word;
+  }
+
+  .intro-photo1,
+  .intro-photo2 {
+    width: 105px;
+    max-width: 35%;
+    padding: 6px 6px 9px;
+    box-sizing: border-box;
+  }
+
+  .intro-photo1 img,
+  .intro-photo2 img {
+    width: 100%;
+    height: 125px;
+    object-fit: cover;
+  }
+
+  /* ANNIVERSARY AND LOVE COUNTERS */
+  .anniversary-content,
+  .love-content {
+    min-height: 110px;
+    width: 100%;
+  }
+
+  .anniversary-content h2,
+  .love-content h2 {
+    font-size: clamp(1.25rem, 5vw, 1.8rem);
+    max-width: 70%;
+    line-height: 1.2;
+  }
+
+  .counter-photo1,
+  .counter-photo2 {
+    width: 65px;
+    padding: 4px 4px 7px;
+    box-sizing: border-box;
+  }
+
+  .counter-photo1 img,
+  .counter-photo2 img {
+    height: 90px;
+    width: 100%;
+  }
+
+  .counter-photo1 {
+    left: 0;
+    top: 10%;
+  }
+
+  .counter-photo2 {
+    right: 0;
+  }
+
+  /* TIME COUNTERS */
+  .time-counter {
+    gap: 5px;
+    width: 100%;
+  }
+
+  .time-box {
+    min-width: 0;
+    flex: 1;
+    padding: 10px 3px;
+    border-radius: 12px;
+  }
+
+  .time-box span {
+    font-size: clamp(1.1rem, 5vw, 1.6rem);
+  }
+
+  .time-box p {
+    font-size: 0.65rem;
+  }
+
+  /* FAVOURITE PLACES */
+  .fav-places-page,
+  .restaurants-page,
+  .movies-page {
+    padding: 30px 16px 100px !important;
+    overflow-y: auto !important;
+    overflow-x: hidden;
+  }
+
+  .fav-grid,
+  .restaurant-grid,
+  .movies-grid {
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .fav-card,
+  .restaurant-card {
+    min-width: 0;
+    min-height: 130px;
+    padding: 15px 7px;
+    overflow-wrap: anywhere;
+  }
+
+  .fav-card h3,
+  .restaurant-card h3 {
+    font-size: 0.95rem;
+  }
+
+  .fav-card p,
+  .restaurant-card p {
+    font-size: 0.7rem;
+  }
+
+  .restaurant-card:nth-child(5) {
+    grid-column: 1 / 3;
+    width: 65%;
+  }
+
+  /* MOVIE CARDS */
+  .movie-card {
+    min-width: 0;
+    padding: 18px 8px;
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+  }
+
+  /* GALLERIES AND POPUPS */
+  .gallery-overlay,
+  .movie-overlay {
+    padding: 12px;
+  }
+
+  .gallery-box,
+  .movie-popup {
+    width: 100%;
+    max-width: 100%;
+    max-height: 85svh;
+    box-sizing: border-box;
+    overflow-y: auto;
+    padding: 35px 14px;
+  }
+
+  .gallery-photos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .gallery-photos img {
+    width: 100%;
+    height: 140px;
+  }
+
+  #restaurantPhotos img {
+    max-width: 100%;
+    height: 180px;
+  }
+
+  /* LOVE LETTER */
+  .love-letter {
+    width: 100%;
+    padding: 25px 18px;
+    overflow-wrap: break-word;
+  }
+
+  .love-letter p {
+    font-size: 0.88rem;
+    line-height: 1.8;
+  }
+
+  /* NAVIGATION */
+  .navigation {
+    bottom: 12px;
+    gap: 18px;
+    padding: 8px 13px;
+    max-width: calc(100% - 30px);
+  }
+
+  .navigation button {
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+  }
+
+}
+
+/* EXTRA SMALL PHONES */
+@media (max-width: 360px) {
+
+  .page.active {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+
+  .fav-grid,
+  .restaurant-grid,
+  .movies-grid {
+    gap: 7px;
+  }
+
+  .counter-photo1,
+  .counter-photo2 {
+    width: 55px;
+  }
+
+  .counter-photo1 img,
+  .counter-photo2 img {
+    height: 75px;
+  }
+
+  .time-box span {
+    font-size: 1.1rem;
+  }
+
+  .time-box p {
+    font-size: 0.58rem;
+  }
+
+}
