@@ -1,0 +1,1156 @@
+:root {
+  --pink: #f6a8bd;
+  --dark-pink: #c94f78;
+  --light-pink: #fff0f4;
+  --cream: #fffaf5;
+  --text: #593a49;
+  --muted: #987783;
+}
+
+* {
+  margin: 0;
+}
+
+body {
+  background:
+    radial-gradient(circle at 10% 10%, #ffe0e9, transparent 40%),
+    radial-gradient(circle at 90% 90%, #fbd9e3, transparent 40%),
+    var(--cream);
+  color: var(--text);
+  font-family: "DM Sans", sans-serif;
+}
+
+/* Applies to All Pages */
+.presentation {
+  height: 100svh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Page 1 Title & Photos */
+.intro-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+  width: 100%;
+}
+
+.intro-content h1 {
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  max-width: 650px;
+}
+
+.intro-photo1, .intro-photo2 {
+  flex-shrink: 0;
+}
+
+.intro-photo1 img,
+.intro-photo2 img {
+  height: 220px;
+  width: 180px;
+  object-fit: cover;
+}
+
+/* MOBILE LAYOUT */
+@media (max-width: 700px) {
+  .intro-content {
+    gap: 12px;
+  }
+
+  .intro-content h1 {
+    font-size: clamp(1.5rem, 5vw, 2.5rem);
+  }
+
+  .intro-photo1,
+  .intro-photo2 {
+    width: 90px;
+    padding: 5px 5px 8px;
+  }
+
+  .intro-photo1 img,
+  .intro-photo2 img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+  }
+}
+
+/* Applies to All Pages */
+.page {
+  text-align: center;
+  width: 100%;
+  height: 100svh;
+  box-sizing: border-box;
+  animation: fadeUp 1s ease;
+  display: none;
+  overflow: hidden;
+}
+
+/* Applies to Current Page */
+.page.active {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  overflow: hidden;
+}
+
+.letter-page {
+  padding-top: 35px !important;
+}
+
+h1, h2 {
+  font-family: "Playfair Display", serif;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(3.3rem, 10vw, 5.5rem);
+}
+
+h1 span, h2 span {
+  color: var(--dark-pink);
+}
+
+h2 {
+  font-size: clamp(2rem, 6vw, 3.2rem);
+}
+
+/* Photo1 on Page 1 */
+.intro-photo1 {
+  background: white;
+  padding: 10px 10px 15px;
+  width: 220px;
+  box-shadow: 0 8px 25px rgba(201, 79, 120, 0.2);
+  transition: all 0.4s ease;
+}
+
+.intro-photo1 img {
+  width: 100%;
+}
+
+/* Photo 1 Hover */
+.intro-photo1:hover {
+  transform: rotate(3deg) scale(1.05);
+  box-shadow: 0 12px 30px rgba(201, 79, 120, 0.3);
+}
+
+.intro-photo2 {
+  background: white;
+  padding: 10px 10px 15px;
+  box-shadow: 0 8px 25px rgba(201, 79, 120, 0.2);
+  transition: all 0.4s ease;
+}
+
+.intro-photo2 img {
+  height: 220px;
+}
+
+/* Photo 2 Hover */
+.intro-photo2:hover {
+  transform: rotate(-3deg) scale(1.05);
+  box-shadow: 0 12px 30px rgba(201, 79, 120, 0.3);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* PRIMARY BUTTON */
+.primary-btn {
+  /* Removes default border around button */
+  border: none;
+  background: var(--dark-pink);
+  color: white;
+  padding: 15px 28px;
+  border-radius: 30px;
+  font-size: .95rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 7px 20px rgba(201,79,120,.2);
+  transition: .30s;
+}
+
+/* Primary Button Hover */
+.primary-btn:hover {
+  transform: translateY(3px);
+  background: #ae3c65;
+}
+
+
+/* PAGE 2: IMPORTANT DAYS */
+.time-page {
+  padding: 20px 20px 75px;
+  box-sizing: border-box;
+  gap: 12px;
+  justify-content: center;
+}
+
+.time-page h1 {
+  color: var(--text);
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  margin-bottom: 5px;
+}
+
+/* INDIVIDUAL MILESTONES */
+.milestone {
+  width: 100%;
+  max-width: 750px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.milestone h2 {
+  font-size: 270%;
+}
+
+/* HEADINGS AND PHOTOS */
+.anniversary-content,
+.love-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 95px;
+}
+
+.anniversary-content h2,
+.love-content h2 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  text-align: center;
+}
+
+/* PHOTOS ON SIDES */
+
+.counter-photo1 {
+  position: absolute;
+  left: 5%;
+}
+
+.counter-photo2 {
+  position: absolute;
+  right: 5%;
+}
+
+.counter-photo1 img,
+.counter-photo2 img {
+  width: 100%;
+  height: 85px;
+  object-fit: cover;
+  display: block;
+}
+
+.counter-photo1:hover {
+  transform: rotate(-4deg) scale(1.05);
+}
+
+.counter-photo2:hover {
+  transform: rotate(4deg) scale(1.05);
+}
+
+/* SUBTITLES */
+.milestone-subtitle {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+/* COUNTER LAYOUT */
+.time-counter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 8px;
+  margin-top: 5px;
+  width: 100%;
+}
+
+.time-box {
+  background: rgba(201, 79, 120, 0.13);
+  border: 1px solid rgba(201, 79, 120, 0.4);
+  border-radius: 16px;
+  padding: 12px 10px;
+  min-width: 75px;
+  box-shadow: 0 5px 15px rgba(201, 79, 120, 0.1);
+}
+
+.time-box span {
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--dark-pink);
+}
+
+.time-box p {
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.75rem;
+  color: var(--text);
+}
+
+@media (max-width: 400px) {
+  .time-counter {
+    gap: 4px;
+  }
+
+  .time-box {
+    min-width: 0;
+    flex: 1;
+    padding: 10px 4px;
+  }
+
+  .time-box span {
+    font-size: 1.5rem;
+  }
+
+  .time-box p {
+    font-size: 0.65rem;
+  }
+}
+
+
+/* ANNIVERSARY: IMAGE ON FAR LEFT */
+.anniversary-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 170px;
+}
+
+.anniversary-content h2 {
+  text-align: center;
+}
+
+.counter-photo1 {
+  position: absolute;
+  left: 15%;
+  top: 10%;
+}
+
+/* FIRST I LOVE YOU: IMAGE ON FAR RIGHT */
+.love-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 170px;
+}
+
+.love-content h2 {
+  text-align: center;
+  font-size: clamp(2rem, 7vw, 4rem);
+}
+
+.counter-photo2 {
+  position: absolute;
+  right: 15%;
+}
+
+/* IMAGE STYLING */
+.counter-photo1,
+.counter-photo2 {
+  background: white;
+  padding: 8px 8px 12px;
+  width: 180px;
+  box-shadow: 0 8px 25px rgba(201, 79, 120, 0.2);
+  transition: 0.4s ease;
+}
+
+.counter-photo1 img,
+.counter-photo2 img {
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.counter-photo1:hover {
+  transform: rotate(4deg) scale(1.05);
+}
+
+.counter-photo2:hover {
+  transform: rotate(-4deg) scale(1.05);
+}
+
+@media (max-width: 700px) {
+  .counter-photo1,
+  .counter-photo2 {
+    width: 90px;
+    padding: 5px 5px 8px;
+  }
+
+  .counter-photo1 img,
+  .counter-photo2 img {
+    height: 120px;
+  }
+
+  .counter-photo1 {
+    left: 2%;
+  }
+
+  .counter-photo2 {
+    right: 2%;
+  }
+
+  .anniversary-content,
+  .love-content {
+    min-height: 130px;
+  }
+}
+
+/* NAVIGATION */
+.navigation {
+  position: fixed;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  background: white;
+  border-radius: 40px;
+  padding: 9px 15px;
+  box-shadow: 0 5px 20px #b77b8c30;
+  z-index: 10;
+}
+
+.navigation button {
+  border: none;
+  background: #ffe7ee;
+  color: var(--dark-pink);
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+.navigation button:hover {
+  color: #ffe7ee;
+  background: var(--dark-pink);
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 500px) {
+  .page {
+    min-height: 100svh;
+    height: auto;
+    padding: 35px 20px 90px;
+    box-sizing: border-box;
+  }
+
+  .presentation {
+    padding: 35px 12px 80px;
+  }
+
+  .letter {
+    font-size: .88rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* PAGE 3: FAVOURITE PLACES */
+.fav-places-page {
+  padding: 35px 25px 80px;
+  gap: 20px !important;
+  justify-content: center;
+  overflow-y: auto !important;
+}
+
+.fav-header {
+  width: 100%;
+  max-width: 750px;
+}
+
+.fav-header h2 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+.fav-header h2 span {
+  color: var(--dark-pink);
+}
+
+/* GRID */
+.fav-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* CARDS */
+.fav-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid #f5d5df;
+  border-radius: 18px;
+  padding: 22px 15px;
+  min-height: 155px;
+  box-sizing: border-box;
+  box-shadow: 0 7px 20px rgba(201, 79, 120, 0.09);
+  transition: 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.fav-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(201, 79, 120, 0.18);
+  border-color: var(--pink);
+}
+
+.fav-number {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  font-size: 0.7rem;
+  color: #d9a1b1;
+  font-weight: 700;
+}
+
+.fav-icon {
+  font-size: 2rem;
+  margin-bottom: 3px;
+}
+
+.fav-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.15rem;
+  color: var(--dark-pink);
+}
+
+.fav-card p {
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* CLICKABLE FAVOURITE CARDS */
+.fav-card {
+  cursor: pointer;
+  width: 100%;
+  font-family: "DM Sans", sans-serif;
+  color: var(--text);
+}
+
+/* GALLERY BACKGROUND */
+.gallery-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(89, 58, 73, 0.65);
+  z-index: 100;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.gallery-overlay.show {
+  display: flex;
+}
+
+/* GALLERY BOX */
+.gallery-box {
+  position: relative;
+  background: var(--cream);
+  width: 100%;
+  max-width: 650px;
+  max-height: 85svh;
+  overflow-y: auto;
+  border-radius: 25px;
+  padding: 35px 25px;
+  text-align: center;
+  box-shadow: 0 15px 50px #593a4940;
+  animation: galleryPop 0.3s ease;
+}
+
+@keyframes galleryPop {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.gallery-close {
+  position: absolute;
+  top: 12px;
+  right: 17px;
+  background: #ffe7ee;
+  border: none;
+  border-radius: 50%;
+  color: var(--dark-pink);
+  font-size: 1.6rem;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+}
+
+.gallery-box h2 {
+  color: var(--dark-pink);
+  font-size: 2rem;
+  margin: 10px 0;
+}
+
+#gallerySubtitle {
+  color: var(--muted);
+  font-style: italic;
+  font-size: 0.85rem;
+  margin-bottom: 20px;
+}
+
+/* PHOTO GRID */
+.gallery-photos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.gallery-photos img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border: 7px solid white;
+  box-sizing: border-box;
+  box-shadow: 0 5px 15px #c94f7820;
+  border-radius: 5px;
+  transition: 0.3s ease;
+}
+
+.gallery-photos img:hover {
+  transform: scale(1.2);
+}
+
+.gallery-footer {
+  color: var(--dark-pink);
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+@media (max-width: 500px) {
+  .gallery-box {
+    padding: 35px 15px;
+  }
+
+  .gallery-photos img {
+    height: 145px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+
+  .fav-places-page {
+    padding: 25px 18px 85px;
+    gap: 15px !important;
+  }
+  .fav-card {
+    min-height: 145px;
+    padding: 22px 10px;
+  }
+
+  .fav-card h3 {
+    font-size: 1rem;
+  }
+
+  .fav-card p {
+    font-size: 0.72rem;
+  }
+
+  .fav-icon {
+    font-size: 1.7rem;
+  }
+
+  .fav-footer {
+    font-size: 0.85rem;
+  }
+}
+
+
+/* PAGE 4: FAVOURITE RESTAURANTS */
+.restaurants-page {
+  padding: 30px 25px 80px;
+  gap: 20px !important;
+  justify-content: center;
+  overflow-y: auto !important;
+}
+
+.restaurant-header {
+  width: 100%;
+  max-width: 750px;
+}
+
+.restaurant-header h2 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+.restaurant-header h2 span {
+  color: var(--dark-pink);
+}
+
+/* RESTAURANT GRID */
+.restaurant-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* CENTRE VILLA CALEDON INN */
+.restaurant-card:nth-child(5) {
+  grid-column: 1 / 3;
+  width: 50%;
+  justify-self: center;
+}
+
+/* RESTAURANT CARDS */
+.restaurant-card {
+  position: relative;
+  background: rgba(255,255,255,0.85);
+  border: 1px solid #f5d5df;
+  border-radius: 18px;
+  padding: 22px 12px;
+  min-height: 155px;
+  box-shadow: 0 7px 20px rgba(201,79,120,0.09);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  transition: 0.3s ease;
+  color: var(--text);
+  font-family: "DM Sans", sans-serif;
+}
+
+.restaurant-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(201,79,120,0.18);
+  border-color: var(--pink);
+}
+
+.restaurant-icon {
+  font-size: 2rem;
+}
+
+.restaurant-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.1rem;
+  color: var(--dark-pink);
+}
+
+.restaurant-card p {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.restaurant-message {
+  color: var(--muted);
+  font-style: italic;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 12px auto;
+}
+
+/* RESTAURANT PHOTO GALLERY */
+#restaurantPhotos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  width: 100%;
+  margin: 25px auto;
+}
+
+/* INDIVIDUAL PHOTOS */
+#restaurantPhotos img {
+  width: 75%;
+  max-width: 300px;
+  height: 260px;
+  object-fit: cover;
+
+  background: white;
+  padding: 9px;
+  box-sizing: border-box;
+
+  box-shadow: 0 7px 20px rgba(201, 79, 120, 0.15);
+  border-radius: 4px;
+
+  transition: 0.3s ease;
+}
+
+/* ONE PHOTO CENTERED */
+#restaurantPhotos img:only-child {
+  width: 80%;
+  max-width: 320px;
+  height: 280px;
+}
+
+#restaurantPhotos img:hover {
+  transform: scale(1.2);
+}
+
+/* MOBILE */
+@media (max-width: 500px) {
+
+  #restaurantPhotos img:only-child {
+    width: 85%;
+    height: 250px;
+  }
+
+  #restaurantPhotos img:not(:only-child) {
+    width: 45%;
+    height: 150px;
+  }
+
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+
+  .restaurants-page {
+    padding: 25px 18px 85px;
+    gap: 15px !important;
+  }
+  
+  .restaurant-card {
+    min-height: 140px;
+    padding: 22px 8px;
+  }
+
+  .restaurant-card h3 {
+    font-size: 0.95rem;
+  }
+
+  .restaurant-card p {
+    font-size: 0.7rem;
+  }
+
+  .restaurant-icon {
+    font-size: 1.7rem;
+  }
+
+}
+
+/* PAGE 5: MOVIES WE'VE SEEN TOGETHER */
+
+.movies-page {
+  justify-content: flex-start !important;
+  padding-top: 65px !important;
+  padding-bottom: 85px;
+  overflow-y: auto !important;
+  gap: 20px !important;
+}
+
+.movies-header {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.movies-header h2 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  margin-bottom: 5px;
+}
+
+.movies-header h2 span {
+  color: var(--dark-pink);
+}
+
+.movies-subtitle {
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.movie-card {
+  background: rgba(255,255,255,0.85);
+  border: 1px solid #f5d5df;
+  border-radius: 18px;
+  padding: 25px 12px;
+  min-height: 110px;
+  color: var(--dark-pink);
+  font-family: "Playfair Display", serif;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 7px 20px rgba(201,79,120,0.09);
+  transition: 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--pink);
+  box-shadow: 0 12px 25px rgba(201,79,120,0.18);
+}
+
+.movie-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(89,58,73,0.65);
+  z-index: 200;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.movie-overlay.show {
+  display: flex;
+}
+
+.movie-popup {
+  position: relative;
+  background: var(--cream);
+  width: 100%;
+  max-width: 500px;
+  max-height: 85svh;
+  overflow-y: auto;
+  padding: 40px 25px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 15px 50px #593a4940;
+  animation: galleryPop 0.3s ease;
+}
+
+.movie-popup h2 {
+  color: var(--dark-pink);
+  font-size: 2rem;
+  margin-bottom: 25px;
+}
+
+.movie-close {
+  position: absolute;
+  top: 12px;
+  right: 17px;
+  background: #ffe7ee;
+  border: none;
+  border-radius: 50%;
+  color: var(--dark-pink);
+  font-size: 1.6rem;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+}
+
+.movie-section {
+  background: #fff0f4;
+  border: 1px solid #f5d5df;
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 15px;
+}
+
+.movie-section h3 {
+  color: var(--dark-pink);
+  font-family: "Playfair Display", serif;
+  font-size: 1.15rem;
+  margin-bottom: 12px;
+}
+
+.movie-section p {
+  color: var(--text);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.movie-ratings {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.movie-ratings div {
+  background: white;
+  border-radius: 12px;
+  padding: 15px 5px;
+}
+
+.movie-ratings span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin-bottom: 8px;
+}
+
+.movie-ratings strong {
+  color: var(--dark-pink);
+  font-size: 1.5rem;
+}
+
+@media (max-width: 500px) {
+  .movie-popup {
+    padding: 40px 15px;
+  }
+
+  .movie-card {
+    font-size: 0.95rem;
+    min-height: 100px;
+  }
+}
+
+
+/* FINAL PAGE: LOVE LETTER */
+.letter-page {
+  padding: 35px 20px 85px;
+  justify-content: flex-start !important;
+  gap: 20px !important;
+  overflow-y: auto !important;
+}
+
+.letter-header {
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.letter-header h2 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+.letter-header h2 span {
+  color: var(--dark-pink);
+}
+
+.letter-header p {
+  color: var(--muted);
+  font-style: italic;
+  margin-top: 8px;
+  font-size: 0.9rem;
+}
+
+/* LETTER PAPER */
+.love-letter {
+  position: relative;
+  width: 100%;
+  max-width: 650px;
+  box-sizing: border-box;
+  background: #fffdfb;
+  padding: 45px 45px;
+  border-radius: 5px;
+  border: 1px solid #f5d5df;
+  box-shadow: 0 10px 30px rgba(201,79,120,0.12);
+  text-align: left;
+  line-height: 1.9;
+}
+
+.letter-decoration {
+  color: var(--pink);
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.love-letter h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.love-letter p {
+  color: var(--text);
+  font-size: 0.95rem;
+  margin-bottom: 18px;
+}
+
+.love-letter .letter-ending {
+  color: var(--dark-pink);
+  font-family: "Playfair Display", serif;
+  font-size: 1.1rem;
+  font-style: italic;
+  margin-top: 25px;
+}
+
+.letter-signature {
+  color: var(--dark-pink);
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: 1.1rem;
+  text-align: right;
+  margin-top: 30px;
+}
+
+/* MOBILE */
+@media (max-width: 500px) {
+
+  .letter-page {
+    padding: 30px 15px 90px;
+  }
+
+  .love-letter {
+    padding: 35px 22px;
+  }
+
+  .love-letter p {
+    font-size: 0.88rem;
+  }
+
+  .love-letter h3 {
+    font-size: 1.3rem;
+  }
+
+}
+
+
+/* CONSISTENT TOP SPACING ON EVERY PAGE */
+.page.active {
+  justify-content: flex-start !important;
+  padding-top: 35px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 500px) {
+  .page.active {
+    padding: 35px 20px 90px !important;
+  }
+}

@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Christopher & Uaeto's 2026 Wrapped</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Browser Finds Font Stylesheets -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!--Requests Two Specific Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <main class="presentation">
+
+
+    <!-- PAGE 1: INTRODUCTION, WEBSITE STARTS HERE-->
+    <section class="page active introduction">
+
+      <div class="intro-content">
+        <div class="intro-photo1">
+          <img src="images/image1.jpg">
+        </div>
+
+        <h1>Christopher & Uaeto's<br> 2026 Wrapped</h1>
+
+        <div class="intro-photo2">
+          <img src="images/image2.jpg">
+        </div>
+      </div> <!-- Intro Content Closer -->
+
+      <div>
+        <p>Before we jump into the new year,<br> I wanted to create something that will help us appreciate the beautiful connection we've built so far.</p>
+      </div>
+
+      <button class="primary-btn" onclick="nextSlide()">
+        <span class="subtitle">❤︎⁠ Let's Take a Look Back ❤︎⁠</span>
+      </button>
+
+    </section> <!-- END OF PAGE 1: INTRODUCTION, WEBSITE STARTS HERE-->
+
+    <!-- PAGE 2: IMPORTANT RELATIONSHIP DATES -->
+    <section class="page time-page">
+
+      <!-- First Counter -->
+      <div class="milestone">
+        <div class="counter-photo1">
+          <img src="images/image3.jpg">
+        </div>
+
+        <h2>Anniversary Date</h2>
+      </div> <!-- Milestone Closer -->
+
+      <p class="milestone-subtitle">
+        February 1st, 2026 - According to you ;)
+      </p>
+
+      <div class="time-counter">
+        <div class="time-box">
+          <span id="months">0</span>
+          <p>Months</p>
+        </div>
+
+        <div class="time-box">
+          <span id="days">0</span>
+          <p>Days</p>
+        </div>
+
+        <div class="time-box">
+          <span id="hours">0</span>
+          <p>Hours</p>
+        </div>
+
+        <div class="time-box">
+          <span id="minutes">0</span>
+          <p>Minutes</p>
+        </div>
+      </div> <!-- Time Counter Closer -->
+
+      <!-- Second Counter -->
+      <div class="milestone">
+        <div class="counter-photo2">
+          <img src="images/image4.jpg">
+        </div>
+
+        <h2>Our first "I Love You"</h2>
+      </div> <!-- Milestone Closer -->
+
+      <p class="milestone-subtitle"> May 24th, 2026 </p>
+
+      <div class="time-counter">
+        <div class="time-box">
+          <span id="love-months">0</span>
+          <p>Months</p>
+        </div>
+
+        <div class="time-box">
+          <span id="love-days">0</span>
+          <p>Days</p>
+        </div>
+
+        <div class="time-box">
+          <span id="love-hours">0</span>
+          <p>Hours</p>
+        </div>
+
+        <div class="time-box">
+          <span id="love-minutes">0</span>
+          <p>Minutes</p>
+        </div>
+      </div> <!-- Time Counter Closer -->
+
+    </section> <!-- END OF PAGE 2: IMPORTANT RELATIONSHIP DATES -->
+
+
+    <!-- PAGE 3: OUR FAVOURITE PLACES -->
+    <section class="page fav-places-page">
+
+      <div class="fav-header">
+        <h2>Our Favourite Places</h2>
+      </div>
+
+      <div class="fav-grid">
+        <!-- Bayfront -->
+        <button class="fav-card" onclick="openGallery('bayfront')">         
+          <div class="fav-icon">🌊</div>
+          <h3>Bayfront</h3>
+        </button>
+
+        <!-- Stoney Creek Rec -->
+        <button class="fav-card" onclick="openGallery('swimming')">
+          <div class="fav-icon">☀️</div>
+          <h3>Swimming</h3>
+        </button>
+
+        <!-- Cuddling -->
+        <button class="fav-card" onclick="openGallery('cuddling')">
+          <div class="fav-icon">🧸</div>
+          <h3>Cuddling</h3>
+        </button>
+
+        <!-- Anywhere Together -->
+        <button class="fav-card" onclick="openGallery('together')">
+          <div class="fav-icon">♡</div>
+          <h3>Anywhere Together :)</h3>
+        </button>
+      </div> <!-- Fav Grid Closer -->
+
+      <!-- Photo Gallery Popup -->
+      <div class="gallery-overlay" id="galleryOverlay">
+        <div class="gallery-box">
+          <button class="gallery-close" onclick="closeGallery()">×</button>
+
+          <h2 id="galleryTitle">Bayfront</h2>
+
+          <div class="gallery-photos" id="galleryPhotos">
+          </div>
+        </div>
+      </div> <!-- Gallery Overlay Closer -->
+
+    </section> <!-- END OF PAGE 3: OUR FAVOURITE PLACES -->
+
+
+    <!-- PAGE 4: OUR FAVOURITE RESTAURANTS -->
+    <section class="page restaurants-page">
+
+      <div class="restaurant-header">
+        <h2>Our Favourite Food Places</h2>
+      </div>
+
+      <div class="restaurant-grid">
+        <button class="restaurant-card"
+          onclick="openRestaurant('burgerpriest')">
+          <span class="restaurant-icon">🍔</span>
+          <h3>The Burger's Priest</h3>
+        </button>
+
+        <button class="restaurant-card"
+          onclick="openRestaurant('tezgah')">
+          <span class="restaurant-icon">🥙</span>
+          <h3>Tezgah</h3>
+        </button>
+
+        <button class="restaurant-card"
+          onclick="openRestaurant('hambrgr')">
+          <span class="restaurant-icon">🍟</span>
+          <h3>HAMBRGR</h3>
+        </button>
+
+        <button class="restaurant-card"
+          onclick="openRestaurant('papajohns')">
+          <span class="restaurant-icon">🍕</span>
+          <h3>Papa John's</h3>
+        </button>
+
+        <button class="restaurant-card"
+          onclick="openRestaurant('villacaledon')">
+          <span class="restaurant-icon">🍽️</span>
+          <h3>Villa Caledon Inn</h3>
+        </button>
+      </div> <!-- Restaurant Grid Closer -->
+
+      <!-- Restaurant Gallery Popup -->
+      <div class="gallery-overlay" id="restaurantOverlay">
+        <div class="gallery-box">
+          <button class="gallery-close" onclick="closeRestaurant()">×</button>
+
+          <h2 id="restaurantTitle">Restaurant</h2>
+
+          <p id="restaurantMessage" class="restaurant-message"></p>
+
+          <div class="gallery-photos" id="restaurantPhotos"> </div>
+        </div>
+      </div> <!-- Gallery Overlay Closer -->
+
+    </section> <!-- END OF PAGE 4: OUR FAVOURITE RESTAURANTS -->
+
+
+    <!-- PAGE 5: MOVIES WE'VE SEEN TOGETHER -->
+    <section class="page movies-page">
+
+      <div class="movies-header">
+        <h2>Movies We've Seen Together</span></h2>
+      </div>
+
+      <div class="movies-grid">
+        <button class="movie-card" onclick="openMovie('sendhelp')">Send Help</button>
+        <button class="movie-card" onclick="openMovie('avatar3')">Avatar 3</button>
+        <button class="movie-card" onclick="openMovie('hailmary')">Hail Mary</button>
+        <button class="movie-card" onclick="openMovie('backrooms')">Backrooms</button>
+        <button class="movie-card" onclick="openMovie('obsession')">Obsession</button>
+        <button class="movie-card" onclick="openMovie('supergirl')">Super-Girl</button>
+        <button class="movie-card" onclick="openMovie('evildead')">Evil Dead Burn</button>
+        <button class="movie-card" onclick="openMovie('spiderman')">Spider-Man: Brand New Day</button>
+        <button class="movie-card" onclick="openMovie('odyssey')">The Odyssey</button>
+        <button class="movie-card" onclick="openMovie('residentevil')">Resident Evil</button>
+        <button class="movie-card" onclick="openMovie('othermommy')">Other Mommy</button>
+        <button class="movie-card" onclick="openMovie('clayface')">Clayface</button>
+      </div>
+
+      <!-- Movie Popup -->
+      <div class="movie-overlay" id="movieOverlay">
+        <div class="movie-popup">
+          <button class="movie-close" onclick="closeMovie()">×</button>
+
+          <h2 id="movieTitle"></h2>
+
+          <div class="movie-section">
+            <h3>♡ Date Watched</h3>
+            <p id="movieDate">Not added yet</p>
+          </div>
+
+          <div class="movie-section">
+            <h3>⭐ Our Ratings</h3>
+
+            <div class="movie-ratings">
+              <div>
+                <span>My Rating</span>
+                <strong id="myRating">__/10</strong>
+              </div>
+
+              <div>
+                <span>Your Rating</span>
+                <strong id="yourRating">__/10</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="movie-section">
+            <h3>💕 Note</h3>
+            <p id="movieMemory">A memory waiting to be added...</p>
+          </div> <!-- Movie Section Closer-->
+        </div> <!-- Movie Pop Up Closer-->
+      </div> <!-- Movie Overlay Closer -->
+
+    </section> <!-- END OF PAGE 5: MOVIES WE'VE SEEN TOGETHER -->
+
+
+  <!-- PAGE 6: LOVE LETTER -->
+  <section class="page letter-page">
+
+    <div class="letter-header">
+      <h2>One Last Thing...</h2>
+    </div>
+
+    <div class="love-letter">
+      <h3>To My Favourite Person,</h3>
+
+      <p>
+        You have been my favourite part of 2026. 
+        I can't believe a year ago we barely knew eachother and now I can't go a day without missing you. 
+        Reaching back out to you was the best decision I made all year, 
+        thank you for doing the same :)
+      </p>
+
+      <p>
+        Thank you for everything you pour into our relationship. 
+        Emotionally and fincancially. I love all our little movie and dinner dates and they wouldn't be possible without you. 
+        Trust me, when I'm up, you will be spoiled 😛.
+      </p>
+
+      <p>
+        Also, your thoughfullness and consideration is something I hope to have one day. 
+        You're one of the few people that has seen me be so vulnerable. 
+        And I appreciate the vulnerability you're willing to me, I know it's not easy to let someone in.
+      </p>
+
+      <p>
+        Thank you for being so gentle and protective with me. 
+        I know it's always coming from a caring place. Sorry for stressing you out sometimes ;)
+      </p>
+
+      <p>
+        I'm the luckiest girl in the world.
+        I can't wait to do 2027 with you.
+        Then 2028 and 2029 and 2030 and 2031 and 2032 and 2033 and 2034 and... forever.
+      </p>
+
+      <div class="letter-signature">
+        Forever yours,
+        <br>
+        Uaeto ♡
+      </div>
+    </div> <!-- Love Letter Closer -->
+
+  </section> <!-- END OF PAGE 6: LOVE LETTER -->
+
+
+  </main> <!-- END OF PRESENTATION -->
+
+
+  <!-- NAVIGATION -->
+  <div class="navigation">
+      <button id="backBtn" onclick="previousSlide()">←</button>
+      <span id="slideCounter">1/6</span>
+      <button id="nextBtn" onclick="nextSlide()">→</button>
+  </div> <!-- END OF NAVIGATION -->
+  
+  
+  <script src="script.js"></script>
+
+
+</body>
+</html>
