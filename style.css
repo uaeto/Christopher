@@ -379,45 +379,39 @@ h1 span, h2 span {
   }
 }
 
-
 /* =================================
    PAGE 3 - FAVOURITE PLACES
    ================================= */
 
-.fav-places-page,
-.restaurants-page {
-  justify-content: center;
-  gap: 25px;
+.fav-places-page {
+  justify-content: center !important;
+  align-items: center;
+  gap: 0 !important;
   overflow-y: auto;
 }
 
-.fav-header,
-.restaurant-header,
-.movies-header,
-.letter-header {
+/* Center the title */
+
+.fav-places-page .fav-header {
   width: 100%;
   max-width: 750px;
+  margin-bottom: 65px;
 }
 
-.fav-header h2,
-.restaurant-header h2,
-.movies-header h2,
-.letter-header h2 {
-  font-size: clamp(2rem, 6vw, 3.2rem);
-}
+/* Center the cards */
 
-.fav-grid,
-.restaurant-grid {
+.fav-places-page .fav-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 15px;
+  gap: 20px;
   width: 100%;
   max-width: 650px;
   margin: 0 auto;
 }
 
-.fav-card,
-.restaurant-card {
+/* Preserve original card styling */
+
+.fav-places-page .fav-card {
   background: rgba(255,255,255,0.85);
   border: 1px solid #f5d5df;
   border-radius: 18px;
@@ -433,32 +427,126 @@ h1 span, h2 span {
   transition: 0.3s ease;
   color: var(--text);
   font-family: "DM Sans", sans-serif;
-  width: 100%;
 }
 
-.fav-card:hover,
-.restaurant-card:hover {
+.fav-places-page .fav-card:hover {
   transform: translateY(-4px);
   box-shadow: 0 12px 25px rgba(201,79,120,0.18);
   border-color: var(--pink);
 }
 
-.fav-icon,
-.restaurant-icon {
-  font-size: 2rem;
+/* Mobile */
+
+@media (max-width: 700px) {
+  .fav-places-page {
+    justify-content: center !important;
+    gap: 0 !important;
+  }
+
+  .fav-places-page .fav-header {
+    margin-bottom: 55px;
+  }
+
+  .fav-places-page .fav-grid {
+    gap: 20px;
+    column-gap: 15px;
+  }
+
+  .fav-places-page .fav-card {
+    min-height: 135px;
+    padding: 15px 8px;
+  }
 }
 
-.fav-card h3,
-.restaurant-card h3 {
-  font-family: "Playfair Display", serif;
-  font-size: 1.1rem;
-  color: var(--dark-pink);
+/* =================================
+   PAGE 4 - RESTAURANTS
+   ================================= */
+
+.restaurants-page {
+  justify-content: center !important;
+  align-items: center;
+  gap: 0 !important;
+  overflow-y: auto;
 }
 
-.restaurant-card:nth-child(5) {
+/* Center title */
+
+.restaurants-page .restaurant-header {
+  width: 100%;
+  max-width: 750px;
+  margin-bottom: 65px;
+}
+
+/* Center restaurant cards */
+
+.restaurants-page .restaurant-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* Preserve original card styling */
+
+.restaurants-page .restaurant-card {
+  background: rgba(255,255,255,0.85);
+  border: 1px solid #f5d5df;
+  border-radius: 18px;
+  padding: 22px 15px;
+  min-height: 155px;
+  box-shadow: 0 7px 20px rgba(201,79,120,0.09);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  transition: 0.3s ease;
+  color: var(--text);
+  font-family: "DM Sans", sans-serif;
+}
+
+.restaurants-page .restaurant-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(201,79,120,0.18);
+  border-color: var(--pink);
+}
+
+/* Keep fifth card centered */
+
+.restaurants-page .restaurant-card:nth-child(5) {
   grid-column: 1 / -1;
   width: 50%;
   justify-self: center;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+  .restaurants-page {
+    justify-content: center !important;
+    gap: 0 !important;
+  }
+
+  .restaurants-page .restaurant-header {
+    margin-bottom: 55px;
+  }
+
+  .restaurants-page .restaurant-grid {
+    gap: 20px;
+    column-gap: 15px;
+  }
+
+  .restaurants-page .restaurant-card {
+    min-height: 135px;
+    padding: 15px 8px;
+  }
+
+  .restaurants-page .restaurant-card:nth-child(5) {
+    width: 65%;
+  }
 }
 
 /* =================================
@@ -768,7 +856,6 @@ h1 span, h2 span {
   }
 
   /* INTRODUCTION */
-
   .intro-content {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -813,10 +900,9 @@ h1 span, h2 span {
   }
 
   /* IMPORTANT DATES */
-
   .time-page {
     justify-content: flex-start !important;
-    gap: 32px !important;
+    gap: 42px !important;
     padding-top: 35px;
   }
 
@@ -861,7 +947,7 @@ h1 span, h2 span {
   .fav-places-page,
   .restaurants-page {
     justify-content: flex-start !important;
-    gap: 20px !important;
+    gap: 40px !important;
   }
 
   .fav-header h2,
