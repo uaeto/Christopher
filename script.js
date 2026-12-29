@@ -155,7 +155,7 @@ const galleries = {
     photos: [
       "images/swimming1.jpg",
       "images/swimming2.jpg",
-      "images/swimming3.JPG",
+      "images/swimming2.jpg",
       "images/swimming4.jpg"
     ]
   },
