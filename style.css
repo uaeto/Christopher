@@ -1156,125 +1156,180 @@ h2 {
 }
 
 
-/* =====================================
-   MOBILE RESPONSIVE FIXES
-   ===================================== */
+/* =========================================
+   COMPLETE MOBILE LAYOUT - ALL SIX PAGES
+   ========================================= */
 
-@media (max-width: 700px) {
+@media screen and (max-width: 700px) {
 
-  /* GENERAL PAGE LAYOUT */
+  /* GLOBAL LAYOUT */
+  html, body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    overflow-x: hidden;
+  }
+
+  body {
+    -webkit-text-size-adjust: 100%;
+  }
+
   .presentation {
     width: 100%;
     height: auto;
     min-height: 100svh;
     padding: 0;
     overflow: visible;
+    display: block;
   }
 
   .page,
   .page.active {
+    display: none;
     width: 100%;
-    height: auto;
     min-height: 100svh;
+    height: auto;
     box-sizing: border-box;
+    padding: 30px 16px 100px !important;
     overflow-x: hidden;
-    overflow-y: auto;
   }
 
   .page.active {
-    padding: 30px 16px 100px !important;
+    display: flex;
+    flex-direction: column;
     justify-content: flex-start !important;
+    align-items: center;
     gap: 20px;
+    overflow-y: auto;
   }
 
-  /* HEADINGS */
-  h1 {
-    font-size: clamp(2rem, 9vw, 3.2rem);
+  /* =====================================
+     PAGE 1 - INTRODUCTION
+     ===================================== */
+
+  .introduction {
+    justify-content: center !important;
+    gap: 25px !important;
   }
 
-  h2 {
-    font-size: clamp(1.6rem, 7vw, 2.4rem);
-  }
-
-  /* INTRO PAGE */
   .intro-content {
-    flex-wrap: wrap;
-    flex-direction: row;
-    justify-content: center;
-    gap: 12px;
-    padding: 20px 5px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas:
+      "photo1 photo2"
+      "heading heading";
+    align-items: center;
+    justify-items: center;
+    width: 100%;
+    gap: 15px 12px;
+  }
+
+  .intro-photo1 {
+    grid-area: photo1;
   }
 
   .intro-content h1 {
-    flex: 0 0 100%;
+    grid-area: heading;
+    width: 100%;
     max-width: 100%;
-    font-size: clamp(2rem, 8vw, 3rem);
+    font-size: clamp(2rem, 9vw, 3rem);
+    line-height: 1.15;
     text-align: center;
     overflow-wrap: break-word;
   }
 
+  .intro-photo2 {
+    grid-area: photo2;
+  }
+
   .intro-photo1,
   .intro-photo2 {
-    width: 105px;
-    max-width: 35%;
-    padding: 6px 6px 9px;
+    width: 100%;
+    max-width: 135px;
+    padding: 7px 7px 10px;
     box-sizing: border-box;
   }
 
   .intro-photo1 img,
   .intro-photo2 img {
+    display: block;
     width: 100%;
-    height: 125px;
+    height: 150px;
     object-fit: cover;
   }
 
-  /* ANNIVERSARY AND LOVE COUNTERS */
-  .anniversary-content,
-  .love-content {
-    min-height: 110px;
+  .introduction > div:not(.intro-content) {
     width: 100%;
+    max-width: 340px;
+    text-align: center;
+    line-height: 1.7;
+    font-size: 0.9rem;
   }
 
-  .anniversary-content h2,
-  .love-content h2 {
-    font-size: clamp(1.25rem, 5vw, 1.8rem);
-    max-width: 70%;
-    line-height: 1.2;
+  .primary-btn {
+    max-width: 100%;
+    padding: 13px 20px;
+    font-size: 0.85rem;
   }
 
-  .counter-photo1,
-  .counter-photo2 {
-    width: 65px;
-    padding: 4px 4px 7px;
+  /* =====================================
+     PAGE 2 - IMPORTANT DATES
+     ===================================== */
+
+  .time-page {
+    justify-content: flex-start !important;
+    padding-top: 35px !important;
+    gap: 16px !important;
+  }
+
+  .milestone {
+    width: 100%;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .milestone h2 {
+    flex: 1;
+    font-size: clamp(1.35rem, 5vw, 1.8rem);
+    text-align: center;
+  }
+
+  .milestone .counter-photo1,
+  .milestone .counter-photo2 {
+    position: static;
+    flex: 0 0 75px;
+    width: 75px;
+    padding: 5px 5px 8px;
     box-sizing: border-box;
   }
 
-  .counter-photo1 img,
-  .counter-photo2 img {
-    height: 90px;
+  .milestone .counter-photo1 img,
+  .milestone .counter-photo2 img {
     width: 100%;
+    height: 95px;
+    object-fit: cover;
   }
 
-  .counter-photo1 {
-    left: 0;
-    top: 10%;
+  .milestone-subtitle {
+    font-size: 0.78rem;
+    text-align: center;
   }
 
-  .counter-photo2 {
-    right: 0;
-  }
-
-  /* TIME COUNTERS */
   .time-counter {
-    gap: 5px;
     width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+    margin: 0;
   }
 
   .time-box {
     min-width: 0;
-    flex: 1;
-    padding: 10px 3px;
+    padding: 12px 3px;
     border-radius: 12px;
+    box-sizing: border-box;
   }
 
   .time-box span {
@@ -1285,58 +1340,77 @@ h2 {
     font-size: 0.65rem;
   }
 
-  /* FAVOURITE PLACES */
+  /* =====================================
+     PAGE 3 - FAVOURITE PLACES
+     ===================================== */
+
   .fav-places-page,
-  .restaurants-page,
-  .movies-page {
-    padding: 30px 16px 100px !important;
-    overflow-y: auto !important;
-    overflow-x: hidden;
+  .restaurants-page {
+    justify-content: flex-start !important;
+    gap: 20px !important;
+  }
+
+  .fav-header,
+  .restaurant-header,
+  .movies-header {
+    width: 100%;
+  }
+
+  .fav-header h2,
+  .restaurant-header h2,
+  .movies-header h2 {
+    font-size: clamp(1.7rem, 7vw, 2.4rem);
+    line-height: 1.2;
   }
 
   .fav-grid,
-  .restaurant-grid,
-  .movies-grid {
+  .restaurant-grid {
     width: 100%;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
+    gap: 12px;
   }
 
   .fav-card,
   .restaurant-card {
+    width: 100%;
     min-width: 0;
-    min-height: 130px;
-    padding: 15px 7px;
+    min-height: 135px;
+    padding: 15px 8px;
+    box-sizing: border-box;
     overflow-wrap: anywhere;
   }
 
   .fav-card h3,
   .restaurant-card h3 {
     font-size: 0.95rem;
+    line-height: 1.3;
   }
 
   .fav-card p,
   .restaurant-card p {
-    font-size: 0.7rem;
+    font-size: 0.72rem;
+  }
+
+  .fav-icon,
+  .restaurant-icon {
+    font-size: 1.8rem;
   }
 
   .restaurant-card:nth-child(5) {
-    grid-column: 1 / 3;
+    grid-column: 1 / -1;
     width: 65%;
+    justify-self: center;
   }
 
-  /* MOVIE CARDS */
-  .movie-card {
-    min-width: 0;
-    padding: 18px 8px;
-    font-size: 0.9rem;
-    overflow-wrap: anywhere;
-  }
+  /* =====================================
+     PAGE 4 - GALLERIES
+     ===================================== */
 
-  /* GALLERIES AND POPUPS */
   .gallery-overlay,
   .movie-overlay {
     padding: 12px;
+    align-items: center;
+    justify-content: center;
   }
 
   .gallery-box,
@@ -1344,9 +1418,14 @@ h2 {
     width: 100%;
     max-width: 100%;
     max-height: 85svh;
+    padding: 35px 15px 25px;
     box-sizing: border-box;
     overflow-y: auto;
-    padding: 35px 14px;
+  }
+
+  .gallery-box h2,
+  .movie-popup h2 {
+    font-size: 1.6rem;
   }
 
   .gallery-photos {
@@ -1356,64 +1435,150 @@ h2 {
 
   .gallery-photos img {
     width: 100%;
-    height: 140px;
+    height: 145px;
   }
 
-  #restaurantPhotos img {
-    max-width: 100%;
-    height: 180px;
+  #restaurantPhotos {
+    gap: 10px;
   }
 
-  /* LOVE LETTER */
+  #restaurantPhotos img,
+  #restaurantPhotos img:only-child {
+    width: 85%;
+    max-width: 260px;
+    height: 190px;
+  }
+
+  #restaurantPhotos img:not(:only-child) {
+    width: 45%;
+    height: 145px;
+  }
+
+  /* =====================================
+     PAGE 5 - MOVIES
+     ===================================== */
+
+  .movies-page {
+    justify-content: flex-start !important;
+    gap: 20px !important;
+  }
+
+  .movies-grid {
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .movie-card {
+    min-width: 0;
+    min-height: 100px;
+    padding: 15px 7px;
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+  }
+
+  .movie-section {
+    padding: 14px 10px;
+  }
+
+  .movie-ratings {
+    gap: 8px;
+  }
+
+  /* =====================================
+     PAGE 6 - LOVE LETTER
+     ===================================== */
+
+  .letter-page {
+    justify-content: flex-start !important;
+    gap: 18px !important;
+  }
+
+  .letter-header {
+    width: 100%;
+  }
+
+  .letter-header h2 {
+    font-size: clamp(1.8rem, 7vw, 2.4rem);
+  }
+
   .love-letter {
     width: 100%;
-    padding: 25px 18px;
+    max-width: 100%;
+    padding: 28px 18px;
+    box-sizing: border-box;
+    line-height: 1.8;
     overflow-wrap: break-word;
   }
 
+  .love-letter h3 {
+    font-size: 1.15rem;
+  }
+
   .love-letter p {
-    font-size: 0.88rem;
+    font-size: 0.9rem;
     line-height: 1.8;
   }
 
-  /* NAVIGATION */
+  .letter-signature {
+    font-size: 1rem;
+  }
+
+  /* =====================================
+     BOTTOM NAVIGATION
+     ===================================== */
+
   .navigation {
-    bottom: 12px;
-    gap: 18px;
-    padding: 8px 13px;
-    max-width: calc(100% - 30px);
+    position: fixed;
+    bottom: max(12px, env(safe-area-inset-bottom));
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 8px 16px;
+    width: max-content;
+    max-width: calc(100% - 35px);
+    box-sizing: border-box;
   }
 
   .navigation button {
-    width: 38px;
-    height: 38px;
+    width: 40px;
+    height: 40px;
     flex-shrink: 0;
+    font-size: 1.1rem;
   }
 
 }
 
-/* EXTRA SMALL PHONES */
-@media (max-width: 360px) {
+/* VERY SMALL PHONES */
+@media screen and (max-width: 360px) {
 
   .page.active {
-    padding-left: 10px !important;
-    padding-right: 10px !important;
+    padding-left: 12px !important;
+    padding-right: 12px !important;
   }
 
-  .fav-grid,
-  .restaurant-grid,
-  .movies-grid {
-    gap: 7px;
+  .intro-photo1,
+  .intro-photo2 {
+    max-width: 115px;
   }
 
-  .counter-photo1,
-  .counter-photo2 {
-    width: 55px;
+  .intro-photo1 img,
+  .intro-photo2 img {
+    height: 125px;
   }
 
-  .counter-photo1 img,
-  .counter-photo2 img {
-    height: 75px;
+  .milestone .counter-photo1,
+  .milestone .counter-photo2 {
+    flex-basis: 62px;
+    width: 62px;
+  }
+
+  .milestone h2 {
+    font-size: 1.25rem;
   }
 
   .time-box span {
