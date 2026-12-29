@@ -93,7 +93,7 @@ function updateCounter() {
 
 /* FIRST "I LOVE YOU" COUNTER */
 // May 24th, 2026
-const startDate2 = new Date(2026, 4, 24, 19, 49);
+const startDate2 = new Date(2026, 4, 24, 0, 0);
 
 function updateLoveCounter() {
 
@@ -155,7 +155,7 @@ const galleries = {
     photos: [
       "images/swimming1.jpg",
       "images/swimming2.jpg",
-      "images/swimming2.jpg",
+      "images/swimming3.JPG",
       "images/swimming4.jpg"
     ]
   },
