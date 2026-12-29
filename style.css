@@ -399,11 +399,10 @@ h1 span, h2 span {
 }
 
 /* Center the cards */
-
 .fav-places-page .fav-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  gap: 30px;
   width: 100%;
   max-width: 650px;
   margin: 0 auto;
@@ -478,11 +477,10 @@ h1 span, h2 span {
 }
 
 /* Center restaurant cards */
-
 .restaurants-page .restaurant-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  gap: 40px;
   width: 100%;
   max-width: 650px;
   margin: 0 auto;
